@@ -11,6 +11,11 @@
   "homepage": "https://lawdiver.com/products/tax",
   "repository": "https://github.com/lawdiver/lawdiver-tax-claude-plugin",
   "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://lawdiver.com/products/tax",
+  "supportUrl": "https://lawdiver.com/products/tax",
+  "privacyPolicyUrl": "https://lawdiver.com/privacy",
+  "termsOfServiceUrl": "https://lawdiver.com/terms",
   "keywords": [
     "legal",
     "tax",
