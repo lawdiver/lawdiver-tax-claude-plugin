@@ -1,0 +1,22 @@
+{
+  "name": "lawdiver-tax",
+  "displayName": "LawDiver Tax",
+  "version": "0.2.0",
+  "description": "Federal tax research with LawDiver Tax: search Code/regs/IRS materials, retrieve by year, Tax Court caselaw, treaties with implementing legislation, and IRS guidance checks via MCP.",
+  "author": {
+    "name": "LawDiver",
+    "email": "support@lawdiver.com",
+    "url": "https://lawdiver.com"
+  },
+  "homepage": "https://lawdiver.com/products/tax",
+  "repository": "https://github.com/lawdiver/lawdiver-tax-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "tax",
+    "irs",
+    "irc",
+    "research",
+    "mcp"
+  ]
+}
