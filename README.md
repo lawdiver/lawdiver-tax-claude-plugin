@@ -21,11 +21,11 @@ This repository is the **public Claude plugin package** for the Tax vertical. It
 | `get_tax_treaty` | Treaty search or retrieve (with implementing-legislation links). |
 | `check_tax_authority` | Batch-check IRS guidance cites (not IRC/regs). |
 
-## Install (after directory listing)
+## Install
 
-Once published in Anthropic’s plugin directory / community marketplace, install from Claude Code or Cowork using the in-product Plugins UI, then authenticate LawDiver Tax via `/mcp` (OAuth).
+**claude.ai (approved):** open [LawDiver Tax in the Claude directory](https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0), click Connect, sign in to LawDiver, and click Allow. Full steps: https://lawdiver.com/products/mcp/connect-claude-tax
 
-Until then, test locally:
+**Claude Code / Cowork plugin:** install from the Plugins UI when listed, or test locally:
 
 ```bash
 claude --plugin-dir .
@@ -37,14 +37,17 @@ Then run `/mcp`, authenticate **lawdiver-tax**, and try:
 
 ## Authentication
 
-- **Preferred:** OAuth through `/mcp/tax` after enabling the plugin (no key paste).
-- **Manual (Claude Code / other clients):** `ld_tax_` API key — see https://lawdiver.com/products/tax
+- **Preferred (claude.ai):** OAuth via the Claude directory listing (no key paste).
+- **Claude Code / other clients:** `ld_tax_` API key — see https://lawdiver.com/products/tax
 
 Create an account at https://lawdiver.com if you do not already have one.
 
 ## Documentation
 
-- Product / MCP setup: https://lawdiver.com/products/tax
+- Product: https://lawdiver.com/products/tax
+- Claude directory: https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0
+- Claude Tax MCP setup: https://lawdiver.com/products/mcp/connect-claude-tax
+- ChatGPT Tax setup: https://lawdiver.com/products/mcp/connect-chatgpt-tax
 - REST Tax API: https://lawdiver.com/products/tax-api
 - Integration examples: https://github.com/lawdiver/LawDiver-tax-api
 - Privacy: https://lawdiver.com/privacy

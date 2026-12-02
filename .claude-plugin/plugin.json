@@ -1,7 +1,7 @@
 {
   "name": "lawdiver-tax",
   "displayName": "LawDiver Tax",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Federal tax research with LawDiver Tax: search Code/regs/IRS materials, retrieve by year, Tax Court caselaw, treaties with implementing legislation, and IRS guidance checks via MCP.",
   "author": {
     "name": "LawDiver",
