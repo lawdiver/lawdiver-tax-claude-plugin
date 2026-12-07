@@ -23,7 +23,7 @@ This repository is the **public Claude plugin package** for the Tax vertical. It
 
 ## Install
 
-**claude.ai (approved):** open [LawDiver Tax in the Claude directory](https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0), click Connect, sign in to LawDiver, and click Allow. Full steps: https://lawdiver.com/products/mcp/connect-claude-tax
+**claude.ai (approved):** open [LawDiver Tax in the Claude directory](https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0), click Connect, sign in to LawDiver, and click Allow. Full steps: https://lawdiver.com/connectors/connect-claude-tax
 
 **Claude Code / Cowork plugin:** install from the Plugins UI when listed, or test locally:
 
@@ -46,8 +46,8 @@ Create an account at https://lawdiver.com if you do not already have one.
 
 - Product: https://lawdiver.com/products/tax
 - Claude directory: https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0
-- Claude Tax MCP setup: https://lawdiver.com/products/mcp/connect-claude-tax
-- ChatGPT Tax setup: https://lawdiver.com/products/mcp/connect-chatgpt-tax
+- Claude Tax MCP setup: https://lawdiver.com/connectors/connect-claude-tax
+- ChatGPT Tax setup: https://lawdiver.com/connectors/connect-chatgpt-tax
 - REST Tax API: https://lawdiver.com/products/tax-api
 - Integration examples: https://github.com/lawdiver/LawDiver-tax-api
 - Privacy: https://lawdiver.com/privacy
