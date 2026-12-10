@@ -1,6 +1,6 @@
 ---
 name: tax-research
-description: Research U.S. federal tax law with the LawDiver Tax tools. Find the Code, regulations, IRS guidance, Tax Court opinions, treaties and forms; read the law as of the transaction year; and check every revenue ruling, procedure or notice before citing it. Do not invent citations, statuses or quotes.
+description: "Federal tax law research: Internal Revenue Code, Treasury regulations, IRS guidance, Tax Court cases, tax treaties, IRS forms. Use when the user asks a U.S. federal tax question or needs a tax authority found, read or checked."
 ---
 
 # Tax research (LawDiver Tax)

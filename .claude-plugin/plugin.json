@@ -1,8 +1,8 @@
 {
   "name": "lawdiver-tax",
   "displayName": "LawDiver Tax Research",
-  "version": "0.2.2",
-  "description": "Federal tax research with LawDiver Tax: search Code/regs/IRS materials, retrieve by year, Tax Court caselaw, treaties with implementing legislation, and IRS guidance checks via MCP.",
+  "version": "0.3.0",
+  "description": "Federal tax law research for Claude: search and read the Internal Revenue Code, Treasury regulations, IRS guidance (revenue rulings, revenue procedures, notices, letter rulings), the Internal Revenue Manual, IRS forms and instructions, Tax Court and federal tax caselaw, and U.S. tax treaties. Check IRS guidance for revocation or supersession before citing, and read the Code as of any tax year. Read-only. Free signup.",
   "author": {
     "name": "LawDiver",
     "email": "support@lawdiver.com",
@@ -17,11 +17,20 @@
   "privacyPolicyUrl": "https://lawdiver.com/privacy",
   "termsOfServiceUrl": "https://lawdiver.com/terms",
   "keywords": [
-    "legal",
     "tax",
-    "irs",
+    "tax law",
+    "tax research",
+    "federal tax",
+    "internal revenue code",
     "irc",
-    "research",
+    "treasury regulations",
+    "irs",
+    "irs guidance",
+    "revenue ruling",
+    "tax court",
+    "tax treaty",
+    "irm",
+    "legal research",
     "mcp"
   ]
 }

@@ -1,8 +1,16 @@
 # LawDiver Tax — Claude plugin
 
-Official Claude Code / Cowork plugin for [LawDiver Tax](https://lawdiver.com/products/tax): federal tax research over IRC, Treas. regs, IRS guidance, Tax Court, forms, and treaties.
+Federal tax law research for Claude: search and read the Internal Revenue Code, Treasury regulations, IRS guidance, the Internal Revenue Manual, IRS forms, Tax Court and federal tax caselaw, and U.S. tax treaties, with checks for revoked or superseded IRS guidance.
 
-This repository is the **public Claude plugin package** for the Tax vertical. It is separate from caselaw LawDiver (`lawdiver/lawdiver-claude-plugin`) and from OpenAI / ChatGPT surfaces.
+Official Claude Code / Cowork plugin for [LawDiver Tax](https://lawdiver.com/products/tax). This repository is the **public Claude plugin package** for the Tax vertical. It is separate from caselaw LawDiver (`lawdiver/lawdiver-claude-plugin`) and from OpenAI / ChatGPT surfaces.
+
+## What you can ask
+
+- "Is Rev. Rul. 99-7 still good law?"
+- "Show IRC § 162(m) as it read in 2017 and redline it against the current version"
+- "Find Tax Court cases on the § 183 hobby-loss factors"
+- "Which treaty article governs U.S.–UK pension distributions?"
+- "Get Form 8938 with its instructions"
 
 ## What’s included
 
@@ -23,7 +31,7 @@ This repository is the **public Claude plugin package** for the Tax vertical. It
 
 ## Install
 
-**claude.ai (approved):** open [LawDiver Tax in the Claude directory](https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0), click Connect, sign in to LawDiver, and click Allow. Full steps: https://lawdiver.com/connectors/connect-claude-tax
+**claude.ai:** follow the step-by-step guide at https://lawdiver.com/connectors/connect-claude-tax — add the connector, sign in to LawDiver, and click Allow.
 
 **Claude Code / Cowork plugin:** install from the Plugins UI when listed, or test locally:
 
@@ -37,7 +45,7 @@ Then run `/mcp`, authenticate **lawdiver-tax**, and try:
 
 ## Authentication
 
-- **Preferred (claude.ai):** OAuth via the Claude directory listing (no key paste).
+- **Preferred (claude.ai):** OAuth through the connector (no key paste).
 - **Claude Code / other clients:** `ld_tax_` API key — see https://lawdiver.com/products/tax
 
 Create an account at https://lawdiver.com if you do not already have one.
@@ -45,7 +53,6 @@ Create an account at https://lawdiver.com if you do not already have one.
 ## Documentation
 
 - Product: https://lawdiver.com/products/tax
-- Claude directory: https://claude.ai/directory/65c5e10f-ed12-4f92-8df3-85b45523d3d0
 - Claude Tax MCP setup: https://lawdiver.com/connectors/connect-claude-tax
 - ChatGPT Tax setup: https://lawdiver.com/connectors/connect-chatgpt-tax
 - REST Tax API: https://lawdiver.com/products/tax-api
